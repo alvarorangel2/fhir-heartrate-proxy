@@ -1,0 +1,11 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven build
+target/
+
+# IDE
+*.iml
+.idea/
